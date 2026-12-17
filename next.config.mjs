@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
+    // Serve images straight from their source: the card CDNs already send cached
+    // WebP, and crawlers were using up Vercel's Image Optimization quota.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',

@@ -5,8 +5,8 @@ import { useState } from 'react';
 import { getCardRotation, getDecorationType } from '@/lib/utils';
 
 export default function TcgCardItem({ card }: { card: any }) {
-  const OFFICIAL_BACK = '/images/card-back.png';
-  const [imgSrc, setImgSrc] = useState(card.image ? `${card.image}/high.webp` : OFFICIAL_BACK);
+  const OFFICIAL_BACK = '/images/card-back.webp';
+  const [imgSrc, setImgSrc] = useState(card.image ? `${card.image}/low.webp` : OFFICIAL_BACK);
 
   const rotateClass = getCardRotation(card.id);
   const decType = getDecorationType(card.name);

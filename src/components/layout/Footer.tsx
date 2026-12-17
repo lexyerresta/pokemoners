@@ -23,7 +23,7 @@ export default function Footer() {
           className="w-28 h-28 md:w-36 md:h-36 mb-0.5"
         >
           <Image 
-            src="/images/pikachu-clean-v7.png" 
+            src="/images/pikachu-clean-v7.webp" 
             alt="Pikachu" 
             width={160} 
             height={160}
@@ -41,7 +41,7 @@ export default function Footer() {
           className="w-40 h-40 md:w-56 md:h-56 -mx-4 md:-mx-12"
         >
           <Image 
-            src="/images/charizard-clean-v7.png" 
+            src="/images/charizard-clean-v7.webp" 
             alt="Charizard" 
             width={260} 
             height={260}
@@ -59,7 +59,7 @@ export default function Footer() {
           className="w-28 h-28 md:w-32 md:h-32 mb-1 md:mb-2"
         >
           <Image 
-            src="/images/gengar-clean-v7.png" 
+            src="/images/gengar-clean-v7.webp" 
             alt="Gengar" 
             width={160} 
             height={160}
