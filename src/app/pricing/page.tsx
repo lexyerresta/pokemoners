@@ -16,7 +16,7 @@ import { useRouter, usePathname } from 'next/navigation';
 function PricingCard({ card, isEven }: { card: any, isEven: boolean }) {
   const { t } = useLanguage();
   const decType = getDecorationType(card.name);
-  const OFFICIAL_BACK = '/images/card-back.png';
+  const OFFICIAL_BACK = '/images/card-back.webp';
   
   const [imgSrc, setImgSrc] = useState(card.images?.small || OFFICIAL_BACK);
 
